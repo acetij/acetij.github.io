@@ -1,0 +1,17 @@
+baseURL = 'https://acetij.github.io/'
+languageCode = 'en-us'
+title = 'Johnny Aceti'
+
+disableKinds = ['taxonomy', 'term']
+
+[markup]
+  [markup.highlight]
+    style = 'monokai'
+    lineNos = false
+
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [['$$', '$$'], ['\[', '\]']]
+      inline = [['$', '$'], ['\(', '\)']]
